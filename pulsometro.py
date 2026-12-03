@@ -18,8 +18,8 @@ class Pulsometro:
 
 
     async def conectar(self):
-            conectado=await self.client.connect()   #establezco la conex
-            if  conectado:
+            await self.client.connect()   #establezco la conex
+            if  self.client.is_connected:
                 print(f"Sensor {self.nombre} conectado correctamente!")
             else:
                 print(f"Sensor {self.nombre} NO  conectado")
